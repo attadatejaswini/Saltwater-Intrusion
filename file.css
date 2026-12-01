@@ -1,0 +1,425 @@
+body {
+    background: whitesmoke;
+    color: black;
+    font-size:18px;
+    font-weight:normal;
+    text-align:center;
+    margin-top: 10px 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: lightblue;
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 6px;
+  box-shadow: 0 4px 4px rgba(0,0,0.06);
+  margin-top:12px;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1f4f63; 
+  color: whitesmoke
+}
+
+.row {
+  display: flex; 
+  align-items: flex-start;   /* changed: tops of image and text line up */
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.diagram {
+  flex: 0 0 60%;
+  min-width: 0;
+}
+
+.diagram img,
+.diagram iframe,
+.diagram .flourish-embed {
+  width: 100% !important;
+  max-width: 100%;
+  margin-top: 6px;
+}
+
+.diagram img {
+  height: auto;              /* changed: height:auto applies to the img only */
+}
+
+.col-box{
+  flex: 1;
+  padding: 10px 20px;
+  border: 1px;
+  border-radius: 12px;
+  background-color: lightblue;
+  text-align: left;
+  margin-top: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0.08);
+}
+
+.col-box ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+.col-box li {
+  margin-bottom: 10px;
+}
+
+/* Right column: text box on top, button below */
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  gap: 16px;
+  min-width: 0;
+}
+
+/* Keeps the box full width and from stretching inside the column */
+.right-col .col-box {
+  flex: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Prevents a sideways scrollbar from the full-width banner */
+html {
+  overflow-x: hidden;
+}
+
+/* Full-width banner with background image */
+.banner {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);   
+  margin-top: calc(50% - 50vw); 
+  margin-right: calc(50% - 50vw);   
+  height: 600px;
+  background-image: url("Wetland.jpg");   
+  background-size: cover;          
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;            
+  justify-content: center;        
+}
+
+/* Dark see-through box */
+.banner-box {
+  background-color: rgba(255, 255, 255, 0.7);   
+  padding: 40px 32px;
+  max-width: 720px;
+  margin: 0 20px;
+  text-align: left;
+}
+
+/* Title */
+.banner-title {
+  margin: 0;
+  color:black;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+/* Smaller screens */
+@media (max-width: 768px) {
+  .banner {
+    height: 400px;
+  }
+  .banner-title {
+    font-size: 30px;
+  }
+  .banner-box {
+    padding: 28px 22px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 5%;
+  background-color: whitesmoke;
+  margin-left: calc(50% - 50vw);   
+  margin-top: calc(50% - 50vw); 
+  margin-right: calc(50% - 50vw); 
+  height: 50px;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0,0.06);
+}
+
+.navbar a {
+  color: #46634D;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar a:hover {
+  color: #8A9E79;
+}
+
+*/ FAQ */
+
+.content-section {
+  max-width: 900px;
+  margin-top: 50px;
+  margin-bottom:50px;
+  padding: 9 24px;
+}
+
+.content-section h2 {
+  font-size: 32px;
+  color: #294B38;
+  margin-bottom: 30px;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);   
+  margin-top: calc(50% - 50vw); 
+  margin-bottom: calc(50% - 50vw);   
+  height: 100px;
+  background-color: lightblue;   
+  background-size: cover;           
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;              
+  justify-content: center;          
+}
+
+.section-description {
+  color: #66756A;
+  line-height: 1.7;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+/* FAQ CARDS */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+details {
+  background-color: whitesmoke;
+  color: black;
+  border-radius: 10px;
+  padding: 22px 24px;
+  font-size: 16px;
+  margin-bottom: 14px;
+
+  box-shadow: 0 3px 12px rgba(0, 0,0,0.05);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: black;
+  font-size: 20px;
+}
+
+details p {
+  color: #66756A;
+  line-height: 1.7;
+  margin-top: 16px;
+  margin-bottom: 0px;
+}
+
+
+.btn2 {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #66756A;
+  color: whitesmoke;
+  font-family: 'Times New Roman', Times, serif;
+  border-radius: 6px;
+  box-shadow: 0 4px 4px rgba(0,0,0.06);
+  margin-top:12px;
+  transition: background-color 0.2s ease;
+}
+
+.btn2:hover {
+  background-color: #AFE1AF; 
+  color: black;
+}
+
+.side-img {
+  display: block;
+  width: 100%;         
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);  
+}
+
+
+@media (max-width: 650px) {
+  
+  .nvbar {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .navbar nav {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .content-section h2 {
+    font-size: 26px;
+  }
+}
+
+.footer {
+  background-color: whitesmoke;
+  color: black;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 16px;
+  text-align: center;
+  padding: 24px 20px;
+  margin-top: 40px;         
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  box-sizing: border-box;
+}
+
+.footer p {
+  margin: 6px 0;
+}
+
+
+ CONSERVATION SECTION */
+
+.conservation-section {
+    background-color: #edf4f0;
+    padding: 65px 8%;
+    margin-top: 50px;
+}
+
+/* Heading */
+
+.conservation-heading h2 {
+    color: #315d50;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.conservation-heading p {
+    color: #526b61;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Three cards */
+
+.conservation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+.conservation-card {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.conservation-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* Icons */
+
+.conservation-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* Card text */
+
+.conservation-card h3 {
+    color: #315d50;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.conservation-card p {
+    color: #526b61;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.conservation-card ul {
+    padding-left: 20px;
+    margin-top: 18px;
+}
+
+.conservation-card li {
+    color: #526b61;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 7px;
+}
+
+.conservation-bottom {
+    max-width: 850px;
+    margin: 40px auto 0;
+    margin-bottom:75px;
+    padding: 25px 30px;
+    background-color: #dceae1;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.conservation-bottom h3 {
+    color: #315d50;
+    margin-top: 0;
+}
+
+.conservation-bottom p {
+    color: #526b61;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 750px) {
+    .conservation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .conservation-section {
+        padding: 45px 6%;
+    }
+}
+
